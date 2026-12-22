@@ -1,6 +1,7 @@
 # docker-freshclam
 
 > **Deprecated.** This image is no longer maintained and gets no further updates.
+
 A simple ClamAV Freshclam daemon docker instance based on Alpine
 
 ### To pull container
